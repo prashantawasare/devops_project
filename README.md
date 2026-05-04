@@ -1,15 +1,15 @@
-# DevOps Task Manager - Microservices on Kubernetes
+﻿# DevOps Task Manager - Microservices on Kubernetes
 
 ## Architecture
 ```
-[Developer] → [GitHub] → [Jenkins CI/CD]
-                               ↓
+[Developer] â†’ [GitHub] â†’ [Jenkins CI/CD]
+                               â†“
                      [Docker Build + Push DockerHub]
-                               ↓
+                               â†“
                      [Kubernetes Deployment]
-                     ├── user-service (2 replicas)
-                     ├── task-service (2 replicas)
-                     └── postgres (1 pod + PVC)
+                     â”œâ”€â”€ user-service (2 replicas)
+                     â”œâ”€â”€ task-service (2 replicas)
+                     â””â”€â”€ postgres (1 pod + PVC)
 ```
 
 ## Services
@@ -23,17 +23,17 @@
 ## API Endpoints
 
 ### user-service
-- `GET  /health` — Health check
-- `POST /users/register` — Register new user
-- `POST /users/login` — Login
-- `GET  /users` — List all users
+- `GET  /health` â€” Health check
+- `POST /users/register` â€” Register new user
+- `POST /users/login` â€” Login
+- `GET  /users` â€” List all users
 
 ### task-service
-- `GET    /health` — Health check
-- `GET    /tasks` — List all tasks
-- `POST   /tasks` — Create task
-- `PUT    /tasks/{id}` — Update task status
-- `DELETE /tasks/{id}` — Delete task
+- `GET    /health` â€” Health check
+- `GET    /tasks` â€” List all tasks
+- `POST   /tasks` â€” Create task
+- `PUT    /tasks/{id}` â€” Update task status
+- `DELETE /tasks/{id}` â€” Delete task
 
 ## Quick Start
 
